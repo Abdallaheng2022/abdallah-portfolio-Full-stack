@@ -44,9 +44,46 @@ export type Project = {
   repo?: string;
   demo?: string;
   demoLabel?: string;
+  video?: string;
 };
 
 export const PROJECTS: Project[] = [
+  {
+    title: "Jiwar — Neighborhood Group Buying",
+    year: "2026",
+    summary:
+      "Arabic (right-to-left) platform, built as a team of 4, where neighbors pool orders from verified suppliers to get wholesale prices. Every new neighbor who joins lowers the price for everyone, and finished pools are tracked through to delivery.",
+    highlights: [
+      "Tiered pricing engine: joining runs in one Prisma transaction and recalculates the price for all members",
+      "Same-neighborhood guard sends users to an active pool nearby instead of opening a competing one",
+      "Supplier KYC: suppliers upload their licences and an admin approves them before their offers go live",
+      "Sign-in with Firebase Auth (Google or email) plus Argon2id HttpOnly sessions, role-based portals for users, suppliers and admins",
+      "Layered API (route, controller, service, repository) under /api/v1, with pickup codes and rate limits",
+    ],
+    layers: ["ui", "api", "data"],
+    stack: ["Next.js 15", "React 19", "TypeScript", "Prisma", "Neon Postgres", "Firebase Auth", "Argon2", "Zod", "Tailwind CSS 4", "Vitest"],
+    repo: "https://github.com/Basel-brg/Jiwar",
+    demo: "https://jiwaro.com",
+    demoLabel: "Open live site",
+    video: "https://drive.google.com/file/d/1uy2a-FTX-1m4MDft-9a7u_SlHgK5DCXj/view?usp=sharing",
+  },
+  {
+    title: "SLAYY — Try the Look Store",
+    year: "2026",
+    summary:
+      "Fashion store built in a 4-hour hackathon by a team of 4. Shoppers tap pins on a model photo to buy single pieces or the whole look, pay cash on delivery or by bank transfer, and watch their order status change live.",
+    highlights: [
+      "Shoppable lookbook with pins on each outfit, a 10% discount for buying the complete look, and swipeable clothes-rail and sneaker stages",
+      "Atomic order API: one Prisma transaction checks stock, recalculates prices on the server and deducts inventory",
+      "Bank-transfer checkout with receipt upload to Firebase Storage; admins approve or reject it and the customer sees the change instantly through Firestore",
+      "Admin dashboard for products, sizes and looks, with automatic background removal on uploaded product photos",
+    ],
+    layers: ["ui", "api", "data"],
+    stack: ["Next.js 15", "React 19", "TypeScript", "Prisma", "Neon Postgres", "Firebase Auth / Storage / Firestore", "Zod", "Tailwind CSS 4", "Vitest"],
+    repo: "https://github.com/Basel-brg/hackathon",
+    demo: "https://drive.google.com/file/d/1RQUNWz-7RnP91fMpTrGNYT2urzN7oYw2/view?usp=sharing",
+    demoLabel: "Watch demo video",
+  },
   {
     title: "BelgeNavi",
     year: "2024 – 2025",

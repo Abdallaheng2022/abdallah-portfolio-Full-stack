@@ -69,11 +69,16 @@ export default function Projects() {
                 <span className="font-semibold text-ink">Built with </span>
                 {p.stack.join(", ")}
               </p>
-              {(p.repo || p.demo) && (
-                <div className="mt-4 flex gap-5 text-sm">
+              {(p.repo || p.demo || p.video) && (
+                <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
                   {p.demo && (
                     <a href={p.demo} target="_blank" rel="noreferrer" className="link">
                       {p.demoLabel ?? "Open live demo"}
+                    </a>
+                  )}
+                  {p.video && (
+                    <a href={p.video} target="_blank" rel="noreferrer" className="link">
+                      Watch demo video
                     </a>
                   )}
                   {p.repo && (
