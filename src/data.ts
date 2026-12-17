@@ -54,7 +54,7 @@ export const PROJECTS: Project[] = [
     year: "2026",
     award: "3rd place · CorePro final hackathon",
     summary:
-      "Arabic (right-to-left) platform, built as a team of 4, where neighbors pool orders from verified suppliers to get wholesale prices. Every new neighbor who joins lowers the price for everyone, and finished pools are tracked through to delivery.",
+      "Arabic (right-to-left) platform, built as a team of 4, where neighbors pool orders from verified suppliers to get wholesale prices. Every new neighbor who joins lowers the price for everyone, and finished pools are tracked through to delivery. My part was the front end.",
     highlights: [
       "Tiered pricing engine: joining runs in one Prisma transaction and recalculates the price for all members",
       "Same-neighborhood guard sends users to an active pool nearby instead of opening a competing one",
