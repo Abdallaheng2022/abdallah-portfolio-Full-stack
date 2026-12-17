@@ -51,6 +51,15 @@ export default function Projects() {
                 {p.title}
               </h3>
               {p.year && <p className="mt-1 text-sm text-muted">{p.year}</p>}
+              {p.award && (
+                <a
+                  href="#certificates"
+                  className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-amber-500/50 bg-amber-500/10 px-2.5 py-1 text-xs font-semibold text-amber-700 hover:bg-amber-500/20 dark:text-amber-300"
+                >
+                  <span aria-hidden="true">🏆</span>
+                  {p.award}
+                </a>
+              )}
               <div className="mt-3">
                 <LayerDots layers={p.layers} />
               </div>

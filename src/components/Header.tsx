@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { PROFILE } from "../data";
 
 const NAV = [
+  { href: "#certificates", label: "Certificates" },
   { href: "#projects", label: "Projects" },
   { href: "#skills", label: "Skills" },
   { href: "#experience", label: "Experience" },

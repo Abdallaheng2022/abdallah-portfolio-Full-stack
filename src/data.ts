@@ -45,12 +45,14 @@ export type Project = {
   demo?: string;
   demoLabel?: string;
   video?: string;
+  award?: string;
 };
 
 export const PROJECTS: Project[] = [
   {
     title: "Jiwar — Neighborhood Group Buying",
     year: "2026",
+    award: "3rd place · CorePro final hackathon",
     summary:
       "Arabic (right-to-left) platform, built as a team of 4, where neighbors pool orders from verified suppliers to get wholesale prices. Every new neighbor who joins lowers the price for everyone, and finished pools are tracked through to delivery.",
     highlights: [
@@ -205,6 +207,7 @@ export const SKILLS: { group: string; layer?: Layer; items: string[] }[] = [
     layer: "ui",
     items: [
       "React",
+      "Next.js",
       "React Router",
       "JavaScript (ES6+)",
       "TypeScript",
@@ -220,13 +223,15 @@ export const SKILLS: { group: string; layer?: Layer; items: string[] }[] = [
   {
     group: "Back end",
     layer: "api",
-    items: ["Python", "FastAPI", "REST API design", "Streamlit", "Docker", "Kubernetes", "Airflow"],
+    items: ["Python", "FastAPI", "Node.js", "Express", "REST API design", "Redis", "Streamlit", "Docker", "Kubernetes", "Airflow"],
   },
   {
     group: "Data & AI",
     layer: "data",
     items: [
       "SQL / MySQL",
+      "PostgreSQL",
+      "Prisma",
       "Supabase",
       "FAISS",
       "Qdrant",
@@ -282,5 +287,44 @@ export const EDUCATION = [
     org: "Helwan University, Cairo",
     period: "2018",
     detail: "Thesis: Arabic and English poetry meter detection using RNNs.",
+  },
+];
+
+export type Certificate = {
+  title: string;
+  kind: string;
+  issuer: string;
+  date: string;
+  detail: string;
+  serial?: string;
+  highlight?: boolean;
+  file: string;
+  image: string;
+};
+
+const CERT_DIR = `${import.meta.env.BASE_URL}certificates/`;
+
+export const CERTIFICATES: Certificate[] = [
+  {
+    title: "Third Place — CorePro Software Development Using AI",
+    kind: "Certificate of Achievement",
+    issuer: "Core Istanbul Business Hub",
+    date: "2026",
+    detail:
+      "Third place overall with team Jiwaro, for problem-solving, consistent work through the program and the final hackathon project Jiwar (see Projects), built with AI-assisted development workflows.",
+    highlight: true,
+    file: `${CERT_DIR}CorePro_Certificate_of_Achievement_Third_Place.pdf`,
+    image: `${CERT_DIR}achievement.jpg`,
+  },
+  {
+    title: "CorePro — Software Development Using AI (120 hours)",
+    kind: "Certificate of Completion",
+    issuer: "Core Istanbul Business Hub",
+    date: "2026",
+    detail:
+      "Intensive in-person program: React, Next.js, TypeScript, Node.js, Express, PostgreSQL, Prisma, authentication and security, Redis, testing, Docker and deployment, and AI-assisted development, ending in a full-stack hackathon.",
+    serial: "CORE-SD11-8PWLTX",
+    file: `${CERT_DIR}CorePro_Certificate_of_Completion.pdf`,
+    image: `${CERT_DIR}completion.jpg`,
   },
 ];

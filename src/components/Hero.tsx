@@ -62,6 +62,13 @@ export default function Hero() {
           {PROFILE.headline}
         </h1>
         <p className="mt-6 max-w-[60ch] text-lg text-muted">{PROFILE.intro}</p>
+        <a
+          href="#certificates"
+          className="mt-6 inline-flex items-center gap-2 rounded-full border border-amber-500/50 bg-amber-500/10 px-3.5 py-1.5 text-sm font-semibold text-amber-700 hover:bg-amber-500/20 dark:text-amber-300"
+        >
+          <span aria-hidden="true">🏆</span>
+          3rd place · CorePro Software Development Using AI, 2026
+        </a>
         <div className="mt-8 flex flex-wrap gap-3">
           <a href="#projects" className="btn-primary">
             See my projects

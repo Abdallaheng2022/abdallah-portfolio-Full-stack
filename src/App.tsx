@@ -1,3 +1,4 @@
+import Certificates from "./components/Certificates";
 import Background from "./components/Background";
 import Contact from "./components/Contact";
 import Header from "./components/Header";
@@ -17,6 +18,7 @@ export default function App() {
       <Header />
       <main>
         <Hero />
+        <Certificates />
         <Projects />
         <Skills />
         <Background />
